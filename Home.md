@@ -1,8 +1,7 @@
 Welcome to the Polybius_Histories wiki!
 
 ***
-![](https://upload.wikimedia.org/wikipedia/commons/1/13/Polybius_1548.jpg)
-
+![这张图不适用cc,我们保留一切权利](https://github.com/AndrewImalion/Polybius_Histories/blob/master/cover-Histories.jpg)
 ***
 我们要把波利比阿的《通史》翻译成中文，这应该是一个不小的项目，恐怕短期之内难以完成。
 ### 来源
