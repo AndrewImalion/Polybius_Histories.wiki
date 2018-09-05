@@ -6,7 +6,9 @@ Welcome to the Polybius_Histories wiki!
 我们要把波利比阿的《通史》翻译成中文，这应该是一个不小的项目，恐怕短期之内难以完成。
 ### 来源
 我们应该在每个地方标注出来源，并且相互比照。
-* 希腊语：[Ιστορίαι](https://el.wikisource.org/wiki/%CE%99%CF%83%CF%84%CE%BF%CF%81%CE%AF%CE%B1%CE%B9)  ~~然而我并看不懂希腊语~~
+* 希腊语：[Ιστορίαι](https://el.wikisource.org/wiki/%CE%99%CF%83%CF%84%CE%BF%CF%81%CE%AF%CE%B1%CE%B9) ;
+[希腊英语对照](http://www.perseus.tufts.edu/hopper/text?doc=Plb.+toc&redirect=true)
+~~然而我并看不懂希腊语~~
 * 英语（Paton本）：[Paton translation](https://en.wikisource.org/wiki/The_Histories_(Paton_translation))
 * 英语（Shuckburgh本）：[Shuckburgh](https://www.gutenberg.org/ebooks/44125)
 ### 翻译方法
