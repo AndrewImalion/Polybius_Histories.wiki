@@ -18,4 +18,5 @@
   * [阿迪斯之战](https://github.com/AndrewImalion/Polybius_Histories/blob/master/Book_I.md#30)
   * [迦太基任命职业军人为指挥官](https://github.com/AndrewImalion/Polybius_Histories/blob/master/Book_I.md#32)
   * [突尼斯之战](https://github.com/AndrewImalion/Polybius_Histories/blob/master/Book_I.md#33)
+  * [从历史中获得经验教训](https://github.com/AndrewImalion/Polybius_Histories/blob/master/Book_I.md#35)
 * [Book Ⅱ](https://github.com/AndrewImalion/Polybius_Histories/blob/master/Book_II.md) 
