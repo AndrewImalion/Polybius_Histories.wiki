@@ -22,4 +22,6 @@
   * [罗马撤出北非](https://github.com/AndrewImalion/Polybius_Histories/blob/master/Book_I.md#36)
   * [海难](https://github.com/AndrewImalion/Polybius_Histories/blob/master/Book_I.md#37)
   * [罗马攻占帕讷莫](https://github.com/AndrewImalion/Polybius_Histories/blob/master/Book_I.md#38)
+  * [罗马又遇海难，专注于陆军](https://github.com/AndrewImalion/Polybius_Histories/blob/master/Book_I.md#37)
+  * [帕讷莫之战](https://github.com/AndrewImalion/Polybius_Histories/blob/master/Book_I.md#37)
 * [Book Ⅱ](https://github.com/AndrewImalion/Polybius_Histories/blob/master/Book_II.md) 
